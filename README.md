@@ -9,12 +9,12 @@ I'm Matthijs, a software engineer at [Tytovate](https://tytovate.com) in the Net
 
 ### 🛠️ What I work with
 
-**Languages:** C#, Go, Rust, TypeScript
-**Backend:** .NET, ASP.NET Core, .NET Aspire, REST APIs, PostgreSQL
-**Frontend:** Svelte / SvelteKit, Blazor
-**Cloud & infra:** Azure, Bicep, OpenTofu, Cloudflare, Key Vault, CI/CD with GitHub Actions
-**AI:** LLM-based agents and workflows, tool/MCP integrations, local models, evals
-**Platforms:** Salesforce
+- **Languages:** C#, Go, Rust, TypeScript
+- **Backend:** .NET, ASP.NET Core, .NET Aspire, REST APIs, PostgreSQL
+- **Frontend:** Svelte / SvelteKit, Blazor
+- **Cloud & infra:** Azure, Bicep, OpenTofu, Cloudflare, Key Vault, CI/CD with GitHub Actions
+- **AI:** LLM-based agents and workflows, tool/MCP integrations, local models, evals
+- **Platforms:** Salesforce, AWS, Azure, Google
 
 ### 📐 How I like to build
 
