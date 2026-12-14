@@ -1,23 +1,27 @@
 ### Hi there 👋
 
-My name is Matthijs and I am 41 years old. I am a .NET/C# Developer working on SaaS software in de Azure cloud. 
-- 🔭 I am working on Automate365 Solution for Onboarding, Offboarding and Crossboarding of employee's
-- :rocket: I also worked for [FNV](https://fnv.nl) as an Azure Developer helping with Integration/Migration into the cloud
-- 🌱 I’m currently imporoving my skills in C#, Blazor, Azure, Bicep, Aspire and PostgreSQL
-- 🌱 Understand Design Patterns, Clean Architecture
-- 👯 I’m looking to collaborate on any issues really I enjoy helping and welcome the experience.
+I'm Matthijs, a software engineer at [Tytovate](https://tytovate.com) in the Netherlands. We started as a Salesforce consultancy and are growing into an AI partner for companies, building AI workflows and agents that fit into how teams actually work.
 
-<!--
-**MatthijsvanderPlas/matthijsvanderplas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🤖 Building AI workflow and agent platforms for clients, starting from Salesforce and reaching beyond it
+- 🧪 Experimenting with self-hosted LLMs and evals on local hardware
+- 🧰 Background in .NET/C# and Azure: SaaS for employee on/off/crossboarding (Automate365) and cloud integration and migration work for [FNV](https://fnv.nl)
+- 👯 Happy to collaborate. Open an issue or reach out, I like helping out
 
-Here are some ideas to get you started:
+### 🛠️ What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** C#, Go, Rust, TypeScript
+**Backend:** .NET, ASP.NET Core, .NET Aspire, REST APIs, PostgreSQL
+**Frontend:** Svelte / SvelteKit, Blazor
+**Cloud & infra:** Azure, Bicep, OpenTofu, Cloudflare, Key Vault, CI/CD with GitHub Actions
+**AI:** LLM-based agents and workflows, tool/MCP integrations, local models, evals
+**Platforms:** Salesforce
+
+### 📐 How I like to build
+
+- Clean Architecture and design patterns where they earn their keep, not by default
+- Infrastructure as code, declarative and in the tool itself, without fragile glue scripts
+- Secrets stay out of state and repos: injected at runtime and kept in a vault
+- Integration and migration work: moving legacy systems into the cloud without breaking the business
+- Small, reviewable changes and code the next person can read
+
+📫 Reach me via [LinkedIn](https://www.linkedin.com/in/matthijsvanderplas) or [tytovate.com](https://tytovate.com)
